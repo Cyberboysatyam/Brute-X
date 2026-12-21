@@ -1,63 +1,18 @@
-<h1 align="center">BruteX</h1>
+# Brute-X
 
+A 2023 project about automated password guessing, with shell and Python files. The earlier documentation made claims about speed and platform support without providing reproducible benchmarks.
 
+> [!WARNING]
+> Attempts against live accounts can lock people out and expose credentials. Do not run these scripts against accounts or supply real passwords.
 
-## What's New
+## What to look for in authentication logs
 
-- ` Showing only loading error fixed `
-- ` Password list detection added `
+- **Repeated failures on one account** can signal a guessing attempt or a client with an outdated password.
+- **Failures across many accounts** warrant checking whether they share a source or a time window.
+- **A successful sign-in after a burst of failures** is worth confirming with the account owner.
 
-## Introduction
+For systems you maintain, limit repeated sign-in attempts, support multifactor authentication and keep passwords out of logs.
 
-+ BruteX is a powerful and versatile brute-force tool designed for performing targeted attacks on various platforms. It allows you to conduct brute-force attacks on Instagram, Facebook, and email accounts with remarkable speed and flexibility.
+## License
 
-
-
-
-## Features of BruteX
-
-- Perform brute-force attacks on Instagram, Facebook, and email accounts.
-- Achieve incredible speed with the ability to attempt 100 passwords per second.
-- Use your own custom password list or choose from BruteX's comprehensive built-in password list.
-- Simplify the attack process with the auto attack function, eliminating the need for your own password list.
-
-## Compatibility
-
-- Tested on Termux and Linux.
-- Available for Termux and Linux.
-
-
-## Installation
-
-1. Update and upgrade your system:
-
-- `apt-get update -y`
-- `apt-get upgrade -y `
-
-2. Install Git:
-
-- ` apt-get install git -y `
-
-3. Clone Repository:
-
-- ` git clone https://github.com/Cyberboysatyam/Brute-X.git`
-
-4. Move into BruteX Directory:
-
-- ` cd BruteX `
-
-5. Set permissions:
-
-- ` chmod +x * `
-
-6. Execute setup file to install necessary packages and modules:
-
-- ` bash setup.sh `
-
-7. Now Execute main file:
-
-- ` python3 brutex.py `
-
-Now enjoy
-
-
+[MIT License](./LICENCE) · Copyright © 2023 Cyber-D{~Satyam}
